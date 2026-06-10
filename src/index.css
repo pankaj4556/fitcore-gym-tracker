@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-dark: var(--bg);
+  --color-dark-card: var(--card);
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Bebas Neue', sans-serif;
+}
+
+:root {
+  --brand: #FF4D00;
+  --brand-hover: #E64500;
+  --bg: #08080c;
+  --card: #121218;
+  --card-border: #1f1f2e;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --input-bg: #030303;
+  --glass-bg: rgba(18, 18, 24, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.05);
+}
+
+.light-mode {
+  --brand: #FF4D00;
+  --brand-hover: #E64500;
+  --bg: #f3f4f6;
+  --card: #ffffff;
+  --card-border: #e4e4e7;
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --text-muted: #a1a1aa;
+  --input-bg: #f4f4f5;
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(9, 9, 11, 0.05);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.05em;
+}
+
+/* Force light mode overrides on tailwind classes */
+.bg-dark {
+  background-color: var(--bg) !important;
+}
+.bg-dark-card {
+  background-color: var(--card) !important;
+}
+.text-white {
+  color: var(--text-primary) !important;
+}
+.text-gray-300 {
+  color: var(--text-secondary) !important;
+}
+.text-gray-400 {
+  color: var(--text-secondary) !important;
+}
+.text-gray-500 {
+  color: var(--text-muted) !important;
+}
+.border-gray-800, .border-gray-700 {
+  border-color: var(--card-border) !important;
+}
+.bg-black {
+  background-color: var(--input-bg) !important;
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand);
+}
+
+/* Premium glass panel classes */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+}
+
