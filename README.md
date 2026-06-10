@@ -2,9 +2,9 @@
 
 ## Intern Details
 
-- Intern ID: YOUR_INTERN_ID
-- Full Name: YOUR_FULL_NAME
-- No. of Weeks: X Weeks
+- Intern ID: CITS3804
+- Full Name: Pankaj Kumar
+- No. of Weeks: 4 Weeks
 
 ## Project Scope
 
