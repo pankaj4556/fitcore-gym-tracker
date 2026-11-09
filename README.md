@@ -21,7 +21,7 @@ By consolidating workout routines, nutrition logging, and biometric data in one 
 
 ## Features
 
-- **Dynamic Activity Dashboard**: Real-time trackers for steps, hydration, sleep, active workout duration, and calories burned with instant progression feedback.
+- **Dynamic Activity Dashboard**: Real-time trackers for steps, hydration, sleep, active workout duration, and calories burned with instant progression feedback's.
 - **Interchangeable Member Profiles**: Switch dynamically between configured members, tracking individual statistics, membership details, and specific goals.
 - **Meal Calorie & Goal Trackers**: Real-time calorie logging per meal type alongside target-based fitness milestones with visual progress bars.
 - **Interactive Progress Charts**: Dynamic graphical representation of body weight variations over weeks to visually observe results.
@@ -30,7 +30,7 @@ By consolidating workout routines, nutrition logging, and biometric data in one 
 ## How to Run
 
 1. Download or clone the project folder.
-2. Navigate to the project directory in your terminal and run `npm install` to download dependencies.
+2. Navigate to the project directory in your terminal and run "npm install" to download dependencies.
 3. Run `npm run dev` to start the local development server.
 4. Open the generated local URL (usually `http://localhost:5173`) in your browser.
 
